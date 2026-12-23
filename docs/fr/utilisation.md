@@ -45,7 +45,7 @@ Cliquez sur **Afficher les filtres et options d'affichage** pour ouvrir les filt
 
 ![Filtres et options d'affichage](img/filtres.png)
 
-Quatre filtres sont disponibles : **Type**, **User** (l'identifiant de la personne), **Blog** et **Jeton**. Chaque filtre cherche la valeur exacte : `oauth2_github` trouve les comptes GitHub, mais `oauth2` ne trouve rien. Les filtres se combinent.
+Quatre filtres sont disponibles : **Type**, **Utilisateur** (l'identifiant de la personne), **Blog** et **Jeton**. Chaque filtre cherche la valeur exacte : `oauth2_github` trouve les comptes GitHub, mais `oauth2` ne trouve rien. Les filtres se combinent.
 
 Les options d'affichage règlent le tri (par date, type, utilisateur·ice, blog ou jeton), son ordre (croissant ou décroissant) et le nombre de jetons par page.
 
